@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - LIMA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="https://www.ligamahasiswa.com/assets/img/limalogo.png" alt="LIMA Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" class="active">About Us</a></li>
+                <li><a href="#">Milestone</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact</a></li>
+                <li class="lang"><img src="https://flagcdn.com/w20/id.png" alt="Lang"> EN</li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="about-banner">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Get to know LIMA, and what our main focus is</p>
+        </div>
+    </header>
+
+    <section class="profile-section">
+        <div class="container">
+            <h2 class="section-title"><span>LIMA</span> Profile</h2>
+            
+            <div class="profile-content">
+                <div class="text-col">
+                    <p>
+                        Founded on May 15, 2012, LIMA is a purpose-driven company committed to empowering 
+                        Indonesia's university students through an integrated platform built on sports, 
+                        entertainment, and education.
+                    </p>
+                    <p>
+                        As a leading force in campus life, LIMA bridges academic and non-academic 
+                        experiences, fostering talent development, creativity, and productivity. We are 
+                        dedicated to shaping a future generation that is dynamic, impactful, and ready to lead.
+                    </p>
+                </div>
+
+                <div class="video-col">
+                    <div class="video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/xQS3lS5NuDA" 
+                            title="LIMA Profile Video" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="vision-mission">
+        <div class="container vm-grid">
+            <div class="vm-card">
+                <div class="vm-icon">
+                    <img src="https://img.icons8.com/ios/50/ce1126/telescope.png" alt="Vision">
+                </div>
+                <h3>Vision</h3>
+                <p>To become the leading platform for student sports competitions and entertainment — shaping campus culture across Indonesia.</p>
+            </div>
+            <div class="vm-card">
+                <div class="vm-icon">
+                    <img src="https://img.icons8.com/ios/50/ce1126/target-center.png" alt="Mission">
+                </div>
+                <h3>Mission</h3>
+                <p>To build a healthy and sustainable business ecosystem. To continuously innovate student programs across sports, education, and entertainment. To provide a platform for talented and driven university students to grow and thrive.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="latest-news">
+        <div class="container news-flex">
+            <div class="news-header">
+                <h2>Latest News</h2>
+                <p>Here is some breaking news especially for you.</p>
+                <a href="#" class="btn-see-more">See More</a>
+            </div>
+
+            <div class="news-slider-wrapper">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="news-card" style="background-image: url('https://ligamahasiswa.com/storage/news/news_1767941987.jpg');">
+                                <div class="news-overlay">
+                                    <span class="news-date">05 Dec 2025 • Basketball</span>
+                                    <h4>LIMA Mandiri Basketball...</h4>
+                                    <a href="#" class="read-link">Read →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card" style="background-image: url('https://ligamahasiswa.com/storage/news/news_1767941948.jpg');">
+                                <div class="news-overlay">
+                                    <span class="news-date">05 Dec 2025 • Basketball</span>
+                                    <h4>Rivalitas Besar dan Kejutan...</h4>
+                                    <a href="#" class="read-link">Read →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card" style="background-image: url('https://ligamahasiswa.com/storage/news/news_1767941931.jpg');">
+                                <div class="news-overlay">
+                                    <span class="news-date">29 Nov 2025 • Basketball</span>
+                                    <h4>Perebutan Gengsi Antar...</h4>
+                                    <a href="#" class="read-link">Read →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-button-next custom-nav"></div>
+                    <div class="swiper-button-prev custom-nav"></div>
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1.2,
+            spaceBetween: 20,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            scrollbar: {
+                el: ".swiper-scrollbar",
+                draggable: true,
+            },
+            breakpoints: {
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 2.5 }
+            }
+        });
+    </script>
+    <footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <img src="https://www.ligamahasiswa.com/assets/img/limalogo.png" alt="LIMA Logo" class="footer-logo">
+            <p class="company-name">PT. BINA MAHASISWA INDONESIA</p>
+            <p class="address">
+                Sahid Office Boutique Blok G, Jl. Jend.<br>
+                Sudirman Kav. 86 Jakarta Pusat, DKI<br>
+                Jakarta, 10220
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Who Are We</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Vision and Mission</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h4>Info</h4>
+            <ul>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Press Release</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h4>Find Us</h4>
+            <ul>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container bottom-flex">
+            <div class="lang-selector">
+                <i class="fas fa-globe"></i> EN
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</body>
+</html>
